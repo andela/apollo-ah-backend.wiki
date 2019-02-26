@@ -12,7 +12,7 @@
 
 - `npm run db:create` By default creates database table using `development` config
 
-- `npm run db:create -- production` Creates db table based using `production` config (live server only)
+- `npm run db:create -- production` Creates db table using `production` config (live server only)
 
 ### Generate Models
 
