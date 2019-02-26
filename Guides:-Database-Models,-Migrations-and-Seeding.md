@@ -28,7 +28,7 @@ Where `name` is the name of the model, `attribute` is the attribute of the model
 npm run make:model User --attributes username:string,email:string
 ```
 
-Above command generates a `User` model with a migration, you can find newly created files in the `/models` and `/database/migrations` folders respectively
+Above command generates a `User` model with a migration, you can find newly created files in the `/models` and `/database/migrations` folders respectively. Take a look at the [gist](https://gist.github.com/devdbrandy/19d42ad5aae76d0f090a8e274e463f28) for a `User` model sample in es6.
 
 ### Run migrations
 
