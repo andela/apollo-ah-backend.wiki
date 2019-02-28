@@ -10,7 +10,7 @@
 
 ### Create database tables for active environment
 
-- `npm run db:create` By default creates database table using `development` config
+- `npm run db:create -- development` Creates database table using `development` config
 
 - `npm run db:create -- test` Creates db table using `test` config (relevant for test environment)
 
