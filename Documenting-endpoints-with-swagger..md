@@ -30,6 +30,11 @@ paths:
 
 ```
 **Please note that the paths is a list of the route you end up creating. the route eventually follows like so: ```/user/profile/```**
+**The get just below the ```/:``` is the method while the ```/:``` is the route.**
+**summary is a summary of the route**
+**description is a description of what the route does.**
+**content explains the content being served by the route. As seen above, the content is an application/json file**
+**Schema is a description of the schema of the response. Type describe the response's data type and Item is a data type String which indicates the items in the response's schema**
 
 Document your endpoint in that file using the swagger structure as stated in the documentation link above. Then add a ```jsdoc``` just above your route like so:
 
