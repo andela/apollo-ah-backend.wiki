@@ -14,7 +14,7 @@
 
 - `npm run db:create -- test` Creates db table using `test` config (relevant for running test locally)
 
-   > NOTE: If you'll need to run and test the above command locally, make sure you set `NODE_ENV=test`.
+   > NOTE: If you'll need to run the above command locally for test, make sure you set `NODE_ENV=test`.
    > e.g `NODE_ENV=test npm run db:create -- test`.
    >
    > But then, you'll face an error about missing ENV config variable(s), so make sure to also set config for `DB_CONNECTION`, `DB_HOST`, `DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD`.
